@@ -1,0 +1,10 @@
+Alexey 500
+Gemini 450
+Ayesha 400
+User 350
+Retro 300
+Pulse 250
+Block 200
+Grid 150
+Row 100
+Line 50
